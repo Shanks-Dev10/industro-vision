@@ -51,7 +51,7 @@ const TestimonialSection = () => {
         </div>
 
         {/* Layout */}
-        <section className="py-20 px-6 bg-[#f7f8fa]">
+        <section className="py-20 md:px-6 px-2 bg-[#f7f8fa]">
           <div className="max-w-5xl mx-auto">
             {/* Heading */}
             <div className="text-center mb-12">

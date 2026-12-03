@@ -10,7 +10,7 @@ const navItems = [
   { href: "/service", item: "Services" },
   { href: "/product", item: "Products" },
   { href: "/our-clients", item: "Clients" },
-  { href: "/contact", item: "Contact Us" }
+  { href: "/contact", item: "Contact Us" },
 ];
 
 const Header = () => {
@@ -91,16 +91,16 @@ const Header = () => {
 
             <div className="mt-4 flex flex-col gap-3">
               <a
-                href="tel:+919003253007"
+                href="tel:+918939821722"
                 target="_blank"
                 className="flex items-center gap-2 text-sm font-medium text-foreground/70"
               >
                 <Phone className="h-4 w-4 text--[#009999]" />
-                +91 90032 53007
+                +91 89398 21722
               </a>
 
               <Link to={"/contact"}>
-                <Button  className="rounded-full bg-[#009999]">
+                <Button className="rounded-full bg-[#009999]">
                   Request A Quote
                 </Button>
               </Link>

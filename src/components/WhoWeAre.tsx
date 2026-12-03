@@ -5,23 +5,23 @@ import { Link } from "react-router-dom";
 const features = [
   {
     icon: Target,
-    title: "Precision",
-    desc: "Engineered",
+    title: "Pinpoint Accuracy",
+    desc: "Engineered to the millimeter",
   },
   {
     icon: ShieldCheck,
-    title: "Reliable",
+    title: "Zero-Downtime Reliability",
     desc: "& Robust",
   },
   {
     icon: Cpu,
-    title: "Smart",
-    desc: "Automation",
+    title: "Intelligent Automation",
+    desc: " Workflows that run themselves",
   },
   {
     icon: BarChart3,
-    title: "Future",
-    desc: "Ready",
+    title: "Scalable Architecture",
+    desc: "Ready for tomorrow’s growth",
   },
 ];
 
@@ -35,7 +35,7 @@ export default function WhoWeAre() {
         {/* Top */}
         <div className="flex justify-between items-center border-b pb-7">
           <span className="uppercase text-[#009999] font-semibold tracking-wider">
-            Built to Power Railway Progress.
+            Engineering Smarter Railways for a Safer Tomorrow.
           </span>
 
           <span className="uppercase text-[#009999] font-semibold animate-none md:animate-bounce">
@@ -45,7 +45,7 @@ export default function WhoWeAre() {
 
         {/* Heading */}
         <h2 className="text-4xl lg:text-7xl font-bold text-slate-900 mt-10 mb-16">
-          Who we are
+          The Railmet Edge
         </h2>
 
         {/* Main Grid */}
@@ -53,16 +53,14 @@ export default function WhoWeAre() {
           {/* LEFT */}
           <div className="lg:col-span-6">
             <h3 className="text-3xl font-bold leading-tight text-slate-900">
-              Transforming Rail Operations with{" "}
-              <span className="text-[#009999]">
-                Advanced Weighing Technology.
-              </span>
+              Precision in Motion. <br />
+              <span className="text-[#009999] ">Progress on Track.</span>
             </h3>
 
             <p className="mt-6 text-gray-600 leading-8">
-              We deliver intelligent railway weighing systems that improve
-              operational efficiency, safety, automation and data-driven
-              decision making.
+              We engineer intelligent railway weighing systems that drive
+              operational excellence, enhance safety, enable seamless
+              automation, and transform data into actionable insights.
             </p>
 
             {/* Features */}
@@ -98,7 +96,6 @@ export default function WhoWeAre() {
           {/* CENTER IMAGE */}
 
           <div className="relative lg:col-span-6">
-
             <div className="rounded-[40px] bg-[#0E2438] p-6 md:p-10 text-white shadow-2xl">
               <div className="mb-5 flex items-center gap-4">
                 <div className="rounded-xl bg-cyan-500/20 p-4">
@@ -124,28 +121,26 @@ export default function WhoWeAre() {
 
               <div className="space-y-6 mt-10">
                 <div>
-                  <h5 className="font-semibold text-lg">Global Standards</h5>
-
                   <p className="text-white/60">
-                    International quality compliance and proven reliability.
+                    Micron-Level Precision Engineered to meet global quality tolerances.
                   </p>
                 </div>
 
                 <div>
-                  <h5 className="font-semibold text-lg">
-                    AI-powered Monitoring
-                  </h5>
-
                   <p className="text-white/60">
-                    Real-time analytics for better operational decisions.
+                    Shield Icon Industrial-Grade Reliability Built for continuous, zero-downtime operation.
                   </p>
                 </div>
 
                 <div>
-                  <h5 className="font-semibold text-lg">End-to-End Support</h5>
-
                   <p className="text-white/60">
-                    Consultation, installation and lifetime maintenance.
+                    Chip Icon AI-Powered Automation Real-time monitoring and self-optimizing control.
+                  </p>
+                </div>
+
+                <div>
+                  <p className="text-white/60">
+                    Chart Icon Scalable Architecture Future-proof systems ready for plant expansion.
                   </p>
                 </div>
               </div>

@@ -11,19 +11,19 @@ const ServicesSection = () => {
     {
       title: "ALMS (Asymmetric Load Measuring System)",
       description:
-        "ALMS detects uneven wagon loads in real time, enabling safer, smarter railway operations. It ensures accurate load monitoring and improved rail safety. ",
+        "ALMS : the only indigenous solution which gives uneven ,asymmetry load by wheel,axle,bogie and wagon. Improves safty,speed and productivity",
       href: "/service/asymmetric-load-measuring-system",
     },
     {
       title: "OCLS (Overload Control System)",
       description:
-        "OCLS (Overload Control System) detects overload and underload conditions through accurate load monitoring. It improves railway safety, operational efficiency, and intelligent load management.",
+        "Provides real time loading weight which controls under load & over load. Improves railway safety, operational efficiency. Eradicate fines.",
       href: "/service/over-load-control-system",
     },
     {
       title: "K2 (KIMAX2 AIR)",
       description:
-        "We focus on intelligent air suspension load monitoring, precise axle weight calculation, and real-time overload alerts to ensure safer and more efficient railway operations.",
+        "Contemporary intelligent technology Monitors uneven loading on the pneumatic air suspension coaches. Ensures safety and faster operations",
       href: "/service/k2-truck-onboard-scale-system",
     },
     // {
@@ -35,13 +35,13 @@ const ServicesSection = () => {
     {
       title: "Corner Force Measurement System",
       description:
-        "RailMet fCORN accurately measures corner forces for real-time load balance monitoring, improving railway safety and maintenance efficiency.",
+        "FCORN is an intelligent forcemeasurement solution designed to  identify  real-time force distribution at all four corners of railway rolling stock..",
       href: "service/corner-force-measurement-system",
     },
     {
       title: "AXLIUM",
       description:
-        "it is a portable static weighing system for accurate railway wheel, axle, bogie, wagon, locomotive, and metro coach weighing.  ",
+        "Portable ,easy to install & redeploy Real time weighing system ",
       href: "/service/axlium",
     },
   ];
@@ -52,14 +52,14 @@ const ServicesSection = () => {
         {/* Top Row */}
         <div className="flex flex-col  mb-10 ">
           <div className="flex flex-wrap gap-2 justify-between items-center border-b pb-7">
-          <h3 className="text-[#009999] text-[16px] font-semibold uppercase">
-           Tailored solutions for Railway industry growth
-          </h3>
+            <h3 className="text-[#009999] text-[16px] font-semibold uppercase">
+              Customized Smart Railway industry growth solutions
+            </h3>
 
-          <h4 className="text-[#009999] text-[16px] font-semibold uppercase animate-none md:animate-bounce">
-           [ our solutions ]
-          </h4>
-        </div>
+            <h4 className="text-[#009999] text-[16px] font-semibold uppercase animate-none md:animate-bounce">
+              [ our solutions ]
+            </h4>
+          </div>
           <div className="flex flex-col gap-5 justify-center items-center mb-16  pb-5 pt-2">
             <h2 className="text-4xl md:text-5xl lg:text-7xl font-semibold flex items-end">
               Services
@@ -67,11 +67,10 @@ const ServicesSection = () => {
 
             <div className="flex flex-col justify-center items-center gap-8">
               <div className="flex gap-8">
-
                 <p className="text-gray-600 text-lg leading-relaxed text-center max-w-3xl">
-                  Railmet Technologies delivers precision railway weighing,
-                  wagon load monitoring, and automation solutions for safer and
-                  smarter rail operations.
+                  Railmet Technologies powers safer, smarter railways through
+                  precision weighing, real-time load monitoring, and intelligent
+                  automation.
                 </p>
               </div>
               <div className="flex md:items-center pl-0 md:pl-8">
@@ -104,17 +103,21 @@ const ServicesSection = () => {
                 className="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center mb-6 
   group-hover:bg-[#fff] transition"
               >
-                <Settings  />
+                <Settings />
               </div>
 
               <h3 className="text-xl md:text-2xl  font-bold mb-6 group-hover:text-white">
                 {item.title}
               </h3>
 
-              <p className="text-gray-500 text-sm mb-8 group-hover:text-white">{item.description}</p>
+              <p className="text-gray-500 text-sm mb-8 group-hover:text-white">
+                {item.description}
+              </p>
 
               <div className="flex items-center justify-between border-t pt-5">
-                <span className="font-semibold text-sm group-hover:text-white">Find Out More</span>
+                <span className="font-semibold text-sm group-hover:text-white">
+                  Find Out More
+                </span>
 
                 {/* Arrow */}
                 <span
