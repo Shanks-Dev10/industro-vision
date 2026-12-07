@@ -1,4 +1,4 @@
-import aboutEngineerImg from "@/assets/about-engineer.jpg";
+import aboutEngineerImg from "@/assets/01-about-hero-factory.webp";
 import { ArrowRight, MapPin, Users, DollarSign, Calendar } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -54,7 +54,7 @@ const AboutCompany = () => {
           </div>
 
           <h2 className="text-2xl font-semibold leading-tight mb-6">
-            Advancing railway technology with intelligent automation and precision load monitoring for safer, faster, and more reliable rail operations.
+            Advancing railway technology Through intelligent Automation and Precision load monitoring - Enabling safer, faster, and more reliable rail operations.
 
           </h2>
 

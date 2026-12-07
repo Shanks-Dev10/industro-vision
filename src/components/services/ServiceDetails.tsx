@@ -36,7 +36,11 @@ const ServiceDetails = ({
   return (
     <section className="2xl:max-w-7xl max-w-full mx-auto px-4 md:px-8">
       {/* Top Image */}
-      <img src={serviceImage} alt="service" className="w-full rounded-xl h-full lg:h-[500px] object-cover" />
+      <img
+        src={serviceImage}
+        alt="service"
+        className="w-full rounded-xl h-full lg:h-[500px] object-cover"
+      />
 
       <div className="flex flex-col lg:flex-row gap-10 py-10">
         {/* LEFT SIDE */}
@@ -67,10 +71,10 @@ const ServiceDetails = ({
           {/* Included Section */}
           <div className="py-10">
             <h4 className="md:text-[34px ] text-[22px] font-semibold mb-4">
-              What's Included
+              Advantages
             </h4>
 
-            <p className="text-[#555] mb-6">{whatInclude.description}</p>
+            {/* <p className="text-[#555] mb-6">{whatInclude.description}</p> */}
 
             <ul className="space-y-3">
               {whatInclude.lists.map((item, index) => (
@@ -125,11 +129,7 @@ const ServiceDetails = ({
 
           {/* Contact Card */}
           <div className="bg-[#0B2B3F] p-8 rounded-xl text-white">
-            <h4 className="font-bold mb-3">How Can We Help</h4>
-
-            <p className="text-gray-400 mb-6">
-              If you need any help, please contact us.
-            </p>
+            <h4 className="font-bold text-lg md:text-2xl mb-3">Further Details</h4>
 
             <div className="space-y-5">
               <div className="flex gap-3 items-center">

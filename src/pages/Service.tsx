@@ -3,8 +3,8 @@ import Footer from "@/components/Footer";
 import { ArrowRight, ChevronRight, Cog, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-import alms from "@/assets/alms1.jpeg";
-import k2 from "@/assets/K2 -2.jpeg";
+import alms from "@/assets/11-alms-railmet-sensor-bar.webp";
+import k2 from "@/assets/15-k2-kimax2-air-coach.webp";
 import ocls from "@/assets/ocls.webp";
 import weighting from "@/assets/weighting4.webp";
 import product5 from "@/assets/corner force5.webp";

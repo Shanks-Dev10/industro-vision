@@ -5,22 +5,18 @@ const values = [
     num: "01.",
     title: "Company Profile",
     text1:
-      "Railmet Technology is a company that specializes in providing precise and advanced railway weighing and load monitoring solutions. With a strong focus on providing precise solutions, Railmet is revolutionizing the field of modern rail operations with regard to accuracy in load management and operations. Railmet provides specialized solutions such as the Asymmetric Asymmetric Load Measuring System (ALMS), Overload Control System (OCLS), and Portable Weighing System, among others, to provide better insights and efficient rail operations. These solutions are designed to provide real-time insights, identify any imbalance in the distribution of loads, and provide safe and efficient railway services.",
+      "Railmet Technology is a specialized provider of advanced railway weighing, load monitoring, and intelligent rail automation solutions. With a strong commitment to precision engineering and technological innovation, Railmet is dedicated to enhancing the safety, efficiency, and reliability of modern railway operations.",
     text2:
-      "Railmet Technology’s products are designed to be strong, durable, and user-friendly. Railmet Technology’s products are designed to withstand harsh conditions, such as high loads, vibrations, and harsh weather conditions.",
+      "The company offers a comprehensive range of customized solutions, including the Asymmetric Load Measurement System (ALMS), Overload Control System (OCLS), Rail In-Motion Weighing Systems, and Portable Railway Weighing Systems",
   },
   {
     num: "02.",
     title1: "Vision",
     text1:
-      "To enable precision and safety in railway operations through intelligent weighing solutions.",
+      "To transform railway operations through precision engineering, intelligent weighing technologies",
     title2: "Mission",
-    mission: [
-      "To make railway operations faster and safer.",
-      "To enhance efficiency through intelligent load monitoring.",
-      "To deliver reliable, zero-defect solutions.",
-    ],
-    icon: <Check size={18} />,
+    text2:
+      "Enhancing Safety: To make railway operations safer, fasteR. Driving Efficiency: To optimize railway performance through intelligent load measurement. Advancing Innovation: To continuously develop smart railway technologies that meet evolving industry needs ",
   },
 
   {
@@ -57,7 +53,7 @@ const OurCompany = () => {
 
         <div className="py-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-semibold  text-center">
-            Our Company
+            RAILMET
           </h2>
         </div>
 
@@ -93,17 +89,10 @@ const OurCompany = () => {
                 </div>
                 <div className="py-2">
                   <h3 className="text-xl font-bold">{values[1].title2}</h3>
-                  {values[1].mission.map((mission, index) => (
-                    <div key={index} className="flex items-start gap-3 py-1">
-                      <span className="mt-1 text-green-600">
-                        {values[1].icon}
-                      </span>
 
-                      <p className="text-sm text-gray-600 leading-relaxed">
-                        {mission}
-                      </p>
-                    </div>
-                  ))}
+                  <p className="text-sm text-gray-600 leading-relaxed">
+                    {values[1].text2}
+                  </p>
                 </div>
               </div>
             </div>

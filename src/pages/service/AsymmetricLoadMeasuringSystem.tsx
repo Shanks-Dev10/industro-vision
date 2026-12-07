@@ -4,9 +4,9 @@ import HeroBanner from "@/components/services/HeroSection";
 import HeadingSection from "@/components/services/HeadingSection";
 import ServiceDetails from "@/components/services/ServiceDetails";
 
-import serviceImg from "@/assets/alms1.jpeg";
-import product1 from '@/assets/alms2.jpeg'
-import product2 from '@/assets/alms3.jpeg'
+import serviceImg from "@/assets/12-alms-track-installation.webp";
+import product1 from '@/assets/11-alms-railmet-sensor-bar.webp'
+import product2 from '@/assets/13-alms-field-installation.webp'
 
 const serviceData = {
   title: "Asymmetric Load Measuring System",
@@ -17,7 +17,7 @@ const serviceData = {
     "A service industry is a business that provides services or intangible product to customers, rather than manufacturing goods.",
 
   serviceDescription:
-    "ALMS (Asymmetric Wagon Wheel Load Measuring System) is a dynamic, portable wheel weighing solution designed to measure wheel, axle, bogie, and full wagon weight in real time. It accurately detects lateral and longitudinal load asymmetry to prevent imbalance-related risks. With innovative clamp-on sensors, plug-and-play installation, and no rail cutting required, ALMS ensures quick deployment.",
+    "ALMS (Asymmetric Wagon Wheel Load Measuring System) is a dynamic, portable wheel weighing solution designed to measure wheel, axle, bogie, and full wagon weight in real time. It accurately detects lateral and longitudinal load asymmetry to prevent imbalance-related risks. With innovative clamp-on sensors, ALMS ensures quick deployment.",
 
   image: serviceImg,
 
@@ -33,11 +33,6 @@ const serviceData = {
         "Self-calibration, continuous diagnostics, and intelligent proactive safety monitoring.",
     },
     {
-      heading: "Portable Plug-and-Play Installation",
-      description:
-        "Clamp-on sensors with no rail cutting and installation within two hours.",
-    },
-    {
       heading: "IoT-Enabled Connectivity",
       description:
         "Cloud-based reporting, remote monitoring, and customizable software integration.",
@@ -50,10 +45,8 @@ const serviceData = {
     lists: [
       "In-Motion Wheel, Axle & Bogie Measurement to capture the load data dynamically.",
       "Lateral & Longitudinal Asymmetry Detection to identify left-right and front-rear imbalance.",
-      "Clamp-On Plug-and-Play Design for quick deployment, no shutdown, and on existing times in two hours.",
-      "Autonomous Self-Calibration & Diagnostics for consistent accuracy and system health monitoring.",
+      "Design for quick deployment, no shutdown.",
       "IoT-Enabled Cloud Reporting with high-speed data connectivity and customizable software integration.",
-      "Alarm & Safety Alerts to prevent overload risks, structural fatigue, and track damage.",
     ],
   },
   product1Img: product1,

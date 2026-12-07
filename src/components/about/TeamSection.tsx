@@ -1,7 +1,7 @@
-import team1 from "@/assets/teams/team1.webp";
-import team2 from "@/assets/teams/team2.webp";
-import team3 from "@/assets/teams/team3.webp";
-import team4 from "@/assets/teams/team4.webp";
+import team1 from "@/assets/teams/Ravi.webp";
+import team2 from "@/assets/teams/Gomathi.webp";
+import team3 from "@/assets/teams/Anitha.webp";
+import team4 from "@/assets/teams/Krithika.webp";
 import WholeTeam from "@/assets/teams/whole-team.webp";
 import { url } from "inspector";
 import { Plus } from "lucide-react";
@@ -55,7 +55,7 @@ const TeamSection = () => {
               <img
                 src={m.img}
                 alt={m.name}
-                className="w-full h-[300px] object-cover group-hover:scale-110 transition duration-500"
+                className="w-full h-[400px] object-cover group-hover:scale-110 transition duration-500"
               />
 
               {/* Overlay */}

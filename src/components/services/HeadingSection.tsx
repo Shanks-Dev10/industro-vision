@@ -15,9 +15,9 @@ const HeadingSection = ({heading,description}) => {
           </div>
         </div>
         <div>
-          <p className="md:text-[18px] text-[16px] leading-8 text-black max-w-[500px]">
+          {/* <p className="md:text-[18px] text-[16px] leading-8 text-black max-w-[500px]">
             {description}
-          </p>
+          </p> */}
         </div>
       </div>
     </section>

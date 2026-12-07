@@ -1,6 +1,6 @@
 import railwaysafety from "@/assets/railway-safety.webp"
-import smartloadmeasurement from "@/assets/Smart load measurement.webp"
-import loadprecision from "@/assets/weighting5.webp"
+import smartloadmeasurement from "@/assets/03-about-smart-load-measurement-alms-sensors.webp"
+import loadprecision from "@/assets/04-about-load-precision-weighbridge.webp"
 import featureready from "@/assets/value-innovation.jpg"
 
 const values = [
@@ -50,16 +50,14 @@ const CoreValues = () => {
 
         <div className="flex flex-col justify-center items-center gap-4 py-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-semibold text-center">
-            What We Stand For
+            What Defines Railmet
           </h2>
 
           <div className="flex gap-8">
             {/* <span className="hidden md:flex w-[10px] xl:w-[4px] bg-[#009999]"></span> */}
 
             <p className="text-gray-600 text-[16px] leading-relaxed max-w-2xl text-center">
-              Balancing rails with intelligent technology, we drive innovation
-              and precision to deliver smarter solutions for safer and more
-              efficient rail operations.
+              Precision. Innovation. Reliability. Safety.
             </p>
           </div>
         </div>
