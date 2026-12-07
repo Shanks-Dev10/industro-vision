@@ -7,12 +7,12 @@ import alms from "@/assets/11-alms-railmet-sensor-bar.webp";
 import k2 from "@/assets/15-k2-kimax2-air-coach.webp";
 import ocls from "@/assets/ocls.webp";
 import weighting from "@/assets/weighting4.webp";
-import product5 from "@/assets/corner force5.webp";
+import product5 from "@/assets/corn-force-measuring-system.webp";
 import product6 from "@/assets/Home_slider2.png";
 
 import servicesHero from "@/assets/services-hero.webp";
 import oilImg from "@/assets/oil-platform.webp";
-import workProcessImg from "@/assets/work-process.webp";
+import workProcessImg from "@/assets/10-services-alms-installation-crew.webp";
 import { Link } from "react-router-dom";
 
 import { Swiper, SwiperSlide } from "swiper/react";
