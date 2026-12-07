@@ -6,7 +6,7 @@ import product1 from "@/assets/alms1.jpeg";
 import product2 from "@/assets/ocls.webp";
 import product3 from "@/assets/K2 -2.jpeg";
 import product4 from "@/assets/weighting4.webp";
-import product5 from "@/assets/corner force5.webp";
+import product5 from "@/assets/corn-force-measuring-system.webp";
 import product6 from "@/assets/Home_slider2.png";
 import { Link } from "react-router-dom";
 import {
